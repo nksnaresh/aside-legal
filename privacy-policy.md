@@ -8,9 +8,9 @@
 
 ## 1. About this policy
 
-This is the privacy policy for **Aside**, an app for Mac and iPad that listens through the microphone (and, on Mac, when enabled, the meeting audio playing on your Mac) during interview practice or live interviews, transcribes the audio on your Mac or through a speech-to-text service you select, and surfaces tailored answer suggestions grounded in the user's CV. Aside is published by **Naresh Kumar Singh** ("we", "us"), based in Oakville, Ontario, Canada.
+This is the privacy policy for **Aside**, an app for Mac and iPad that listens through the microphone (and, on Mac, when enabled, the meeting audio playing on your Mac) during interview practice or live interviews, transcribes the audio on your Mac or through a speech-to-text service you select, and surfaces tailored answer suggestions grounded in the user's CV. Aside is published by **Singhtech Pioneers** ("we", "us"), based in Oakville, Ontario, Canada.
 
-If you have questions about this policy or want to exercise any of the rights described below, contact us at **nareshkumar.singh@gmail.com**. We aim to respond within thirty (30) days.
+If you have questions about this policy or want to exercise any of the rights described below, contact us at **support@mantravali.com**. We aim to respond within thirty (30) days.
 
 ---
 
@@ -94,7 +94,7 @@ By using Aside you consent to these international transfers.
 | Operational logs | 24 hours on Cloudflare (request-level logs); aggregated counts kept longer |
 | Account record | Until you delete your account, then erased within 30 days from our active stores. Backup copies may persist for an additional 30 days. |
 
-You can delete individual sessions, profiles, and documents from inside Aside at any time. To delete your entire account, use **Account → Delete Account** in the app: your account, CVs, history and documents are removed from our active stores immediately and you are signed out on every device. You can also email **nareshkumar.singh@gmail.com**; we will complete the deletion within 30 days. Cancel any App Store subscription separately in your Apple ID settings.
+You can delete individual sessions, profiles, and documents from inside Aside at any time. To delete your entire account, use **Account → Delete Account** in the app: your account, CVs, history and documents are removed from our active stores immediately and you are signed out on every device. You can also email **support@mantravali.com**; we will complete the deletion within 30 days. Cancel any App Store subscription separately in your Apple ID settings.
 
 ---
 
@@ -110,7 +110,7 @@ Depending on where you live, you may have the right to:
 - **Withdraw consent** for any processing that relies on consent
 - **Lodge a complaint** with your data protection authority
 
-To exercise any of these, email **nareshkumar.singh@gmail.com** with the subject line `Data Subject Request`. We will verify your identity using the Apple `sub` associated with your account before acting on the request.
+To exercise any of these, email **support@mantravali.com** with the subject line `Data Subject Request`. We will verify your identity using the Apple `sub` associated with your account before acting on the request.
 
 We respond within 30 days. Where local law gives you a longer timeframe (e.g. 45 days under CCPA), we may take that long but will keep you informed.
 
@@ -142,7 +142,7 @@ We will update this policy from time to time. The "Last updated" date at the top
 
 ## 11. Contact
 
-- **Email:** nareshkumar.singh@gmail.com
+- **Email:** support@mantravali.com
 
 ---
 

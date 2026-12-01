@@ -8,7 +8,7 @@
 
 ## 1. The agreement
 
-These Terms of Service ("Terms") form a binding agreement between you and **Naresh Kumar Singh** ("we", "us"), the publisher of **Aside**, an app for Mac and iPad that listens through your microphone and, on Mac, when enabled, the meeting audio playing on your Mac, transcribes it on-device or through a speech-to-text service, and surfaces tailored answer suggestions grounded in your CV.
+These Terms of Service ("Terms") form a binding agreement between you and **Singhtech Pioneers** ("we", "us"), the publisher of **Aside**, an app for Mac and iPad that listens through your microphone and, on Mac, when enabled, the meeting audio playing on your Mac, transcribes it on-device or through a speech-to-text service, and surfaces tailored answer suggestions grounded in your CV.
 
 By installing, opening, or signing into Aside you accept these Terms. If you do not accept them, do not use Aside.
 
@@ -116,7 +116,7 @@ Some jurisdictions don't allow these limitations. In those jurisdictions, our li
 
 ## 10. Indemnification
 
-You agree to indemnify and hold harmless Naresh Kumar Singh from any claim, damage, loss, liability, or expense (including reasonable attorneys' fees) arising out of:
+You agree to indemnify and hold harmless Singhtech Pioneers from any claim, damage, loss, liability, or expense (including reasonable attorneys' fees) arising out of:
 
 - Your breach of these Terms
 - Your violation of any law or third-party right (including intellectual property)
@@ -152,7 +152,7 @@ If you are a consumer in the European Union or United Kingdom, the laws of your 
 
 ## 14. Contact
 
-- **Email:** nareshkumar.singh@gmail.com
+- **Email:** support@mantravali.com
 
 ---
 
